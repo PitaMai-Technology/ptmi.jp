@@ -23,7 +23,7 @@ export default defineNuxtConfig({
   scripts: {
     registry: {
       googleAnalytics: {
-        id: 'G-***',
+        id: 'G-YMJHQ4TNQH',
         trigger: 'onNuxtReady',
         defaultConsent: {
           ad_storage: 'denied',
@@ -36,22 +36,22 @@ export default defineNuxtConfig({
     },
   },
   site: {
-    url: 'https://eita.ptmi.jp',
-    name: '小林栄太のポートフォリオサイト',
+    url: 'https://ptmi.jp',
+    name: 'ピタマイ・テクノロジー公式サイト',
   },
   sitemap: {
     sources: [
       '/api/__sitemap__/urls',
     ],
   },
-  studio: {
-    repository: {
-      provider: 'github',
-      owner: 'otusoa',
-      repo: 'my-site',
-      branch: 'main',
-    },
-  },
+  // studio: {
+  //   repository: {
+  //     provider: 'github',
+  //     owner: 'otusoa',
+  //     repo: 'my-site',
+  //     branch: 'main',
+  //   },
+  // },
   content: {
     build: {
       markdown: {

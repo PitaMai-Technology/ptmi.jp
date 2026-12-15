@@ -10,11 +10,11 @@
 
         <h1 class="text-4xl xl:text-5xl font-bold
                  leading-tight text-ink">
-          なんか色々やってます
+          同人誌など創作系をやってます
         </h1>
 
         <p class="text-base leading-relaxed text-muted">
-          Web技術を中心に、オープンソースソフトウェアの開発や創作活動に取り組む小さな団体です。
+          Web技術を中心に、創作活動に取り組む小さな団体(サークル)です。
         </p>
 
         <div class="hero-actions flex flex-wrap gap-3">

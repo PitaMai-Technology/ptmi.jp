@@ -1,5 +1,6 @@
 ---
-title: Projects root file
+title: 活動・プロジェクト
+description: ピタマイ・テクノロジーでは、OSSの開発・保守やサークル名義での同人誌の制作・発行を中心に活動しています
 ---
 
 ::base-container
@@ -47,8 +48,8 @@ title: Projects root file
     エッセイなど、さまざまなテーマの同人誌を制作・発行予定です。
 
     #actions
-      :::::base-button{align="center" arrow="down" to="#制作物"}
-      詳しく見る
+      :::::base-button{to="/projects/books" arrow="down" align="center"}
+      詳しく見る（工事中）
       :::::
 
     #body

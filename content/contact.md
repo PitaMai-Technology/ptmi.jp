@@ -1,5 +1,6 @@
 ---
-title: Contact file
+title: 問い合わせ
+description: ※アドレスが pitamai.com から、ptmi.jp に変更されましたが、古いpitamai.comのアドレスにお問い合わせいただいても、新しいアドレスに転送されます。ご安心ください。
 ---
 
 ::base-container

@@ -48,13 +48,14 @@ watch(isDesktop, (value) => {
 
           <DialogContent class="menu-panel" :aria-describedby="undefined">
             <div class="flex items-center justify-between border-b bg-green-100 border-neutral-300 px-6 py-5">
-              <DialogTitle class="m-0 text-xl font-bold">
-                メニュー
-              </DialogTitle>
 
               <DialogClose class="menu-close rounded-full" aria-label="メニューを閉じる">
                 <Icon name="i-lucide-x" class="line-height-none close-icon" />
               </DialogClose>
+
+              <DialogTitle class="m-0 text-xl font-bold">
+                メニュー
+              </DialogTitle>
             </div>
 
             <FrontNavigation @navigate="isOpen = false" />

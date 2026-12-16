@@ -1,7 +1,7 @@
 <script setup>
 defineProps({
-  title: { type: String, default: '小林栄太のポートフォリオ' },
-  description: { type: String, default: '研究とWebエンジニアリングについて紹介するポートフォリオサイトです。' },
+  title: { type: String, default: 'ピタマイ・テクノロジー 公式サイト' },
+  description: { type: String, default: 'Web技術を中心に、創作活動に取り組む小さな団体(サークル)です。' },
   path: { type: String, default: '/' },
 })
 
@@ -15,22 +15,21 @@ const url = useRequestURL()
 
     <header class="og-image__header">
       <div class="og-image__identity mb-6">
-        <img src="/eita.svg" alt="小林栄太のポートフォリオサイト" width="64" height="64" />
+        <img src="/logo.png" alt="ピタマイ・テクノロジー" width="64" height="64" />
         <div>
-          小林栄太のポートフォリオサイト
+          ピタマイ・テクノロジー
         </div>
       </div>
       <span class="og-image__path"> {{ url.origin }}{{ path }} </span>
     </header>
 
     <main class="og-image__content">
-      <p class="og-image__label">エンジニアリング / 研究</p>
       <h1 class="og-image__title">{{ title }}</h1>
       <p class="og-image__description">{{ description }}</p>
     </main>
 
     <footer class="og-image__footer">
-      <span class="og-image__handle">eita.vue</span>
+      <span class="og-image__handle">PitaMai Technology</span>
     </footer>
   </div>
 </template>

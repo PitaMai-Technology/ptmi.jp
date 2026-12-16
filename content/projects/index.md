@@ -48,7 +48,7 @@ description: ピタマイ・テクノロジーでは、OSSの開発・保守や�
     エッセイなど、さまざまなテーマの同人誌を制作・発行予定です。
 
     #actions
-      :::::base-button{to="/projects/books" arrow="down" align="center"}
+      :::::base-button{align="center" arrow="down" to="/projects/books"}
       詳しく見る（工事中）
       :::::
 

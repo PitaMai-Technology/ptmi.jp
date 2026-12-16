@@ -52,16 +52,6 @@ loc: /
 
   :::news-list{limit="3"}
   :::
-
-  :::base-button
-  ---
-  to: /discord
-  arrow: external
-  target: _self
-  align: center
-  text: Discordサーバー
-  ---
-  :::
 ::
 
 ::base-container{mode="media-text"}

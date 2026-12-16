@@ -29,12 +29,15 @@ watch(isDesktop, (value) => {
   <aside class="site-header">
     <div class="header-inner mx-auto flex py-4 max-w-6xl max-lg:flex-row-reverse items-center justify-between px-6">
       <NuxtLink class="site-name" to="/">
-        <NuxtImg class="max-lg:h-8 max-lg:w-full" src="/logo.png" alt="PitaMai Technology／ピタマイ・テクノロジー ロゴ" />
+        <picture>
+          <source media="(width < 1024px)" srcset="/favicon.svg" />
+          <NuxtImg class="max-lg:h-8 max-lg:w-8" src="/logo.png" alt="PitaMai Technology／ピタマイ・テクノロジー ロゴ" />
+        </picture>
       </NuxtLink>
 
       <DialogRoot v-if="!isDesktop" v-model:open="isOpen">
-        <DialogTrigger class="menu-trigger rounded-full line-height-none" aria-label="メニューを開く">
-          <span class="text-md">メニュー</span>
+        <DialogTrigger class="menu-trigger max-lg:gap-1 rounded-full line-height-none" aria-label="メニューを開く">
+          <span class="text-md max-md:text-xs">メニュー</span>
           <span aria-hidden="true">
             <Icon name="i-lucide-menu" class="text-xl" />
           </span>

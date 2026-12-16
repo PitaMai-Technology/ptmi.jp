@@ -15,7 +15,7 @@ const url = useRequestURL()
 
     <header class="og-image__header">
       <div class="og-image__identity mb-6">
-        <img src="/logo.png" alt="ピタマイ・テクノロジー" width="64" height="64" />
+        <img src="/favicon.svg" alt="ピタマイ・テクノロジー" width="64" height="64" />
         <div>
           ピタマイ・テクノロジー
         </div>

@@ -52,4 +52,31 @@ loc: /
 
   :::news-list{limit="3"}
   :::
+
+  :::base-button
+  ---
+  to: /discord
+  arrow: external
+  target: _self
+  align: center
+  text: Discordサーバー
+  ---
+  :::
+::
+
+::base-container{mode="media-text"}
+  :::base-button{to="/discord"}
+  Discord
+  :::
+
+  :::base-button{to="https://github.com/PitaMai-Technology" arrow="external" target="_blank"}
+  GitHub
+  :::
+
+  :::base-button{to="https://x.com/pitamai_tech" arrow="external" target="_blank"}
+  Twitter
+  :::
+
+#media
+## リンク集
 ::

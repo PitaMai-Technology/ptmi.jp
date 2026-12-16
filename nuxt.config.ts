@@ -45,7 +45,12 @@ export default defineNuxtConfig({
     ],
   },
   studio: {
-    dev: true
+    repository: {
+      provider: 'github',
+      owner: 'PitaMai-Technology',
+      repo: 'ptmi.jp',
+      branch: 'main',
+    },
   },
   content: {
     build: {

@@ -44,14 +44,9 @@ export default defineNuxtConfig({
       '/api/__sitemap__/urls',
     ],
   },
-  // studio: {
-  //   repository: {
-  //     provider: 'github',
-  //     owner: 'otusoa',
-  //     repo: 'my-site',
-  //     branch: 'main',
-  //   },
-  // },
+  studio: {
+    dev: true
+  },
   content: {
     build: {
       markdown: {

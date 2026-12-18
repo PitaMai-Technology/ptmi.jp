@@ -38,6 +38,7 @@ export default defineNuxtConfig({
   site: {
     url: 'https://ptmi.jp',
     name: 'ピタマイ・テクノロジー公式サイト',
+    defaultLocale: 'ja',
   },
   sitemap: {
     sources: [

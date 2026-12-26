@@ -35,5 +35,5 @@
     "sass-embedded": "^1.109.0",
     "unocss": "^66.14.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.31.0"
 }
